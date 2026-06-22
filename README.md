@@ -1,6 +1,6 @@
 # Mein erstes Repo
 
-Wilkommen zu meinem ersten GitHub-Repository!
+Willkommen zu meinem ersten GitHub-Repository!
 
 ## Über dieses Projekt
 
